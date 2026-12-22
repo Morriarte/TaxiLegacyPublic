@@ -7,8 +7,6 @@
     <title>Taxi Game</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-    <!-- Yandex Games SDK -->
-    <script src="https://yandex.ru/games/sdk/v2"></script>
   </head>
   <body class="dark">
     <div id="unity-container" class="unity-desktop">
@@ -27,15 +25,15 @@
     <script>
       const hideFullScreenButton = "1";
       const buildUrl = "Build";
-      const loaderUrl = buildUrl + "/868620fe8c0d902e09e53a8425fbd480.js";
+      const loaderUrl = buildUrl + "/3bfbae1494eb70abec04e1977c37eb29.loader.js";
       const config = {
-        dataUrl: buildUrl + "/8f4c94eaac8b309579cd42a1e9d326fe.data.unityweb",
-        frameworkUrl: buildUrl + "/fa706d2de6b0851f0a5cfde7f7304680.js.unityweb",
-        codeUrl: buildUrl + "/88ff60612d3322c12b424bb9cfb51033.wasm.unityweb",
+        dataUrl: buildUrl + "/e592587bf3e89add5894018f88a2ac58.data.unityweb",
+        frameworkUrl: buildUrl + "/fe08e1e9e9526ec3de28420a2ff54556.framework.js.unityweb",
+        codeUrl: buildUrl + "/318f319f106e8136f89e30308d3cff6f.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Rockwheel Games",
         productName: "Taxi Game",
-        productVersion: "1.0",
+        productVersion: "2.0",
       };
 
       const container = document.querySelector("#unity-container");
@@ -90,28 +88,6 @@
         });
       };
       document.body.appendChild(script);
-    </script>
-    <script>
-      YaGames.init({
-        adv: {
-          onAdvClose: wasShown => {
-            console.info('adv closed!');
-          }
-        }
-      })
-        .then(ysdk => {
-          sdk = ysdk;
-          sdk.adv.showFullscreenAdv({ callbacks: {} });
-        });
-
-      function showFullscreenAd() {
-        sdk.adv.showFullscreenAdv({
-          callbacks: {
-            onClose: function (wasShown) { },
-            onError: function (error) { }
-          }
-        })
-      }
     </script>
   </body>
 </html>
